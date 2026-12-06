@@ -1,0 +1,20 @@
+{
+  "name": "exmol",
+  "package": "exmol",
+  "version": "1.0.0",
+  "title": "مكتبة exmol — مكتبة exmol للغة APL للغة APL",
+  "description": "مكتبة exmol للغة APL. كلمات عربية للغة APL تلف حزمة exmol.",
+  "entry": "exmol_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "exmol"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "exmol"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-exmol"
+}
