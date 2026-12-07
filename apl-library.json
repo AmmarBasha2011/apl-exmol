@@ -2,7 +2,7 @@
   "name": "exmol",
   "package": "exmol",
   "version": "1.0.0",
-  "title": "مكتبة exmol — مكتبة exmol للغة APL للغة APL",
+  "title": "مكتبة exmol للغة APL",
   "description": "مكتبة exmol للغة APL. كلمات عربية للغة APL تلف حزمة exmol.",
   "entry": "exmol_funcs.py",
   "license": "PSF-2.0",
